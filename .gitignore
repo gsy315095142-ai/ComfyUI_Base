@@ -1,42 +1,24 @@
 # ============================
-# ComfyUI 项目 .gitignore
+# ComfyUI 工作区 .gitignore
 # ============================
 
+# ---------- 第三方项目源码（不提交） ----------
+# ComfyUI 本身是第三方仓库，通过 git clone 获取，不纳入本仓库
+ComfyUI/
+
+# A1111 WebUI（如果以后安装）
+stable-diffusion-webui/
+
+# Fooocus（如果以后安装）
+Fooocus/
+
 # ---------- 模型文件（体积大，不提交） ----------
-# 如需管理模型，建议用 Git LFS 或单独的模型仓库
 *.safetensors
 *.ckpt
 *.pt
 *.pth
 *.bin
 *.onnx
-
-# ---------- 模型目录 ----------
-ComfyUI/models/checkpoints/
-ComfyUI/models/loras/
-ComfyUI/models/vae/
-ComfyUI/models/controlnet/
-ComfyUI/models/embeddings/
-ComfyUI/models/unet/
-ComfyUI/models/clip/
-ComfyUI/models/diffusion_models/
-ComfyUI/models/style_models/
-ComfyUI/models/gligen/
-ComfyUI/models/upscale_models/
-ComfyUI/models/hypernetworks/
-ComfyUI/models/classifier/
-ComfyUI/models/diffusers/
-
-# ---------- A1111 WebUI 模型目录 ----------
-stable-diffusion-webui/models/Stable-diffusion/
-stable-diffusion-webui/models/Lora/
-stable-diffusion-webui/models/VAE/
-stable-diffusion-webui/models/ControlNet/
-stable-diffusion-webui/embeddings/
-
-# ---------- Fooocus 模型目录 ----------
-Fooocus/models/checkpoints/
-Fooocus/models/loras/
 
 # ---------- Python ----------
 __pycache__/
@@ -48,12 +30,12 @@ venv/
 .venv/
 env/
 
-# ---------- ComfyUI 运行时 ----------
-ComfyUI/output/
-ComfyUI/temp/
-ComfyUI/input/
-ComfyUI/web/extensions/core/
-ComfyUI/custom_nodes/*/.__pycache__/
+# ---------- 日志 ----------
+*.log
+
+# ---------- pip 缓存 / 临时文件 ----------
+pip_*.log
+comfyui_launch.log
 
 # ---------- 系统文件 ----------
 Thumbs.db
@@ -65,9 +47,6 @@ desktop.ini
 .vscode/
 *.swp
 *.swo
-
-# ---------- 日志 ----------
-*.log
 
 # ---------- 环境变量 ----------
 .env
