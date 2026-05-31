@@ -1,52 +1,33 @@
-# ============================
-# ComfyUI 工作区 .gitignore
-# ============================
-
-# ---------- 第三方项目源码（不提交） ----------
-# ComfyUI 本身是第三方仓库，通过 git clone 获取，不纳入本仓库
-ComfyUI/
-
-# A1111 WebUI（如果以后安装）
-stable-diffusion-webui/
-
-# Fooocus（如果以后安装）
-Fooocus/
-
-# ---------- 模型文件（体积大，不提交） ----------
-*.safetensors
-*.ckpt
-*.pt
-*.pth
-*.bin
-*.onnx
-
-# ---------- Python ----------
 __pycache__/
 *.py[cod]
-*.pyo
-*.egg-info/
-*.egg
-venv/
-.venv/
-env/
-
-# ---------- 日志 ----------
-*.log
-
-# ---------- pip 缓存 / 临时文件 ----------
-pip_*.log
-comfyui_launch.log
-
-# ---------- 系统文件 ----------
-Thumbs.db
-.DS_Store
-desktop.ini
-
-# ---------- IDE ----------
-.idea/
+/output/
+/input/
+!/input/example.png
+/models/
+/temp/
+/custom_nodes/
+!custom_nodes/example_node.py.example
+extra_model_paths.yaml
+/.vs
 .vscode/
-*.swp
-*.swo
+.idea/
+venv*/
+.venv/
+/web/extensions/*
+!/web/extensions/logging.js.example
+!/web/extensions/core/
+/tests-ui/data/object_info.json
+/user/
+*.log
+web_custom_versions/
+.DS_Store
+filtered-openapi.yaml
+uv.lock
+.comfy_environment
 
-# ---------- 环境变量 ----------
-.env
+# 临时/调试脚本
+hook_breaker_*.py
+inspect_error.py
+inspect_pua.py
+fix_workflow.py
+new_updater.py
