@@ -24,3 +24,6 @@ web_custom_versions/
 filtered-openapi.yaml
 uv.lock
 .comfy_environment
+
+# local upgrade temp dirs (zips/backups)
+_upgrade_temp_*/
